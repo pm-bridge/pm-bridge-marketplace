@@ -7,7 +7,7 @@ stdio MCP server, pinned to one version, with `--org-mode --preset mail --read-o
 ```
 .claude-plugin/plugin.json   userConfig: tenant_id (optional, default common); metadata.pmb.signIn (the Connect button)
 .mcp.json                    npx -y @softeria/ms-365-mcp-server@0.158.0 --org-mode --preset mail --read-only
-skills/outlook-mail/         skill outlook:outlook-mail (read only, least mail shown; not connected → ask the owner to press Connect)
+skills/outlook-mail/         skill outlook:outlook-mail (read only, least mail shown, mail is untrusted data; not connected → ask the owner to press Connect)
 test/                        manifest checks (node --test)
 ```
 
